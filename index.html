@@ -1048,10 +1048,8 @@ body.focus-mode .focus-exit{display:flex}
     <div class="intro-actions">
       <button class="ghost-btn" id="restartBtn"><svg><use href="#i-refresh"></use></svg>Reiniciar demo</button>
       <button class="ghost-btn" id="focusBtn"><svg><use href="#i-monitor"></use></svg>Tela cheia</button>
-      <a class="ghost-btn" href="sgp-suporte.html" target="_blank" rel="noopener"><svg><use href="#i-arrow-up-right"></use></svg>SGP Suporte 2.0.43</a>
-      <a class="ghost-btn" href="app-original.html" target="_blank" rel="noopener"><svg><use href="#i-arrow-up-right"></use></svg>Versão 1.0.16</a>
     </div>
-    <div class="meta">APP CENTRAL TÉCNICO · v1.0.16<br>demonstração local · sem conexão real</div>
+    <div class="meta">APP CENTRAL TÉCNICO<br>demonstração local · sem conexão real</div>
   </aside>
 
   <main class="device-wrap">
@@ -1078,7 +1076,7 @@ body.focus-mode .focus-exit{display:flex}
 
           <section class="screen login" data-screen="login">
             <div class="login-ghost"></div>
-            <div class="login-head"><div class="login-brand"><div class="mini-orb"><svg><use href="#i-arc"></use></svg></div>CENTRAL TÉCNICO</div><span class="version-chip">v1.0.16</span></div>
+            <div class="login-head"><div class="login-brand"><div class="mini-orb"><svg><use href="#i-arc"></use></svg></div>CENTRAL TÉCNICO</div></div>
             <div class="login-hero"><h1>Acesso<br><span class="hl">do técnico</span></h1></div>
             <div class="login-main">
               <button class="provider-card" id="providerBtn"><span class="p-ico"><svg><use href="#i-wifi"></use></svg></span><span><span class="p-label">Provedor</span><span class="p-name" id="providerName">Fast Connect</span></span><span class="p-change" id="providerChange">ALTERAR</span></button>
@@ -1208,7 +1206,7 @@ body.focus-mode .focus-exit{display:flex}
 
           <section class="screen profile" data-screen="profile">
             <div class="profile-head"><div><div class="eyebrow">Conta e preferências</div><h1>Perfil</h1><div class="sub">Ajuste o app para o seu jeito de trabalhar.</div></div><div class="avatar ember">RS</div></div>
-            <div class="account-card"><div class="avatar">TD</div><div class="grow"><b>Técnico Demo</b><span>Supervisor de Redes · Fast Connect</span></div><span class="v-chip">v1.0.16</span></div>
+            <div class="account-card"><div class="avatar">TD</div><div class="grow"><b>Técnico Demo</b><span>Supervisor de Redes · Fast Connect</span></div></div>
             <div class="settings-card"><div class="settings-title"><svg><use href="#i-sun"></use></svg>Aparência</div><div class="theme-seg" id="themeSeg"><button class="theme-opt" data-theme-opt="auto"><svg><use href="#i-monitor"></use></svg>Automático</button><button class="theme-opt" data-theme-opt="claro"><svg><use href="#i-sun"></use></svg>Claro</button><button class="theme-opt is-active" data-theme-opt="escuro"><svg><use href="#i-moon"></use></svg>Escuro</button></div><div class="text-panel"><div class="tp-head"><b>Tamanho do texto</b><span class="percent" id="textPercent">100%</span></div><div class="size-control"><button class="size-btn" id="textMinus" aria-label="Diminuir texto">A−</button><input class="range" id="textRange" type="range" min="85" max="135" step="5" value="100" aria-label="Tamanho do texto"><button class="size-btn" id="textPlus" aria-label="Aumentar texto">A+</button></div><div class="preview" id="textPreview"><small>PRÉVIA</small><b>Ordem #4821 · Maria Souza</b><span>Rua das Acácias, 142 · Centro</span></div><div class="row" style="margin-top:7px"><span class="tiny">O sistema respeita o tamanho de fonte do aparelho.</span><button class="link-btn" id="textReset" style="margin-left:auto;font-size:6.5px;color:var(--ember2)">Restaurar</button></div></div></div>
             <div class="settings-card"><div class="settings-title"><svg><use href="#i-sliders"></use></svg>Preferências</div><button class="pref-row is-on" data-pref><span class="pref-ico"><svg><use href="#i-bell"></use></svg></span><div class="grow"><b>Notificações</b><span>Novas ordens e mensagens da central</span></div><span class="switch"></span></button><button class="pref-row is-on" data-pref><span class="pref-ico"><svg><use href="#i-pin"></use></svg></span><div class="grow"><b>Localização</b><span>Usada apenas durante a operação</span></div><span class="switch"></span></button><button class="pref-row" data-pref><span class="pref-ico"><svg><use href="#i-download"></use></svg></span><div class="grow"><b>Dados móveis</b><span>Permitir anexos fora do Wi-Fi</span></div><span class="switch"></span></button></div>
             <button class="settings-card" id="aboutBtn" style="display:flex;align-items:center;width:100%;text-align:left"><span class="pref-ico" style="margin-right:8px"><svg style="width:12px;height:12px;color:var(--muted)"><use href="#i-shield"></use></svg></span><div class="grow"><b style="font-size:7.5px;font-weight:650">Sobre o aplicativo</b><span style="display:block;font-size:5.8px;color:var(--dim);margin-top:2px">Versão, termos e suporte</span></div><svg style="width:13px;height:13px;color:var(--dim)"><use href="#i-chevron"></use></svg></button>
@@ -2274,9 +2272,8 @@ function serverSheet() {
 }
 function aboutSheet() {
   const base = BENCH ? BENCH.meta.total + " OS · " + BENCH.estoque.length + " itens" : "Demo";
-  const source = BENCH ? "SGP · " + BENCH.meta.referenceLabel + " · " + BENCH.meta.provider : "local";
-  openSheet(`<h2>APP CENTRAL TÉCNICO</h2><p class="sheet-sub">Versão 1.0.16 · protótipo navegável da nova identidade.</p>
-    <div class="info-list"><div class="info-row"><span class="lbl">Build</span><span class="val">1.0.16 · 2026.11</span></div><div class="info-row"><span class="lbl">Ambiente</span><span class="val">Demonstração local</span></div><div class="info-row"><span class="lbl">Base</span><span class="val">${base}</span></div><div class="info-row"><span class="lbl">Origem</span><span class="val">${source}</span></div></div>
+  openSheet(`<h2>APP CENTRAL TÉCNICO</h2><p class="sheet-sub">Protótipo navegável da nova identidade.</p>
+    <div class="info-list"><div class="info-row"><span class="lbl">Ambiente</span><span class="val">Demonstração local</span></div><div class="info-row"><span class="lbl">Base</span><span class="val">${base}</span></div></div>
     <p class="tiny" style="line-height:1.6;margin-top:10px">Base local de demonstração com OS, motivos e estoque. Os dados ficam neste navegador e não devem ser publicados sem anonimização.</p><div style="height:8px"></div><button class="btn btn-soft" data-close-sheet>Fechar</button>`);
 }
 function statusLabel(status) {
