@@ -1079,9 +1079,9 @@ body.focus-mode .focus-exit{display:flex}
             <div class="login-head"><div class="login-brand"><div class="mini-orb"><svg><use href="#i-arc"></use></svg></div>CENTRAL TÉCNICO</div></div>
             <div class="login-hero"><h1>Acesso<br><span class="hl">do técnico</span></h1></div>
             <div class="login-main">
-              <button class="provider-card" id="providerBtn"><span class="p-ico"><svg><use href="#i-wifi"></use></svg></span><span><span class="p-label">Provedor</span><span class="p-name" id="providerName">Fast Connect</span></span><span class="p-change" id="providerChange">ALTERAR</span></button>
+              <button class="provider-card" id="providerBtn"><span class="p-ico"><svg><use href="#i-wifi"></use></svg></span><span><span class="p-label">Provedor</span><span class="p-name" id="providerName">Teste Provedor</span></span><span class="p-change" id="providerChange">ALTERAR</span></button>
               <form id="loginForm" autocomplete="off">
-                <div class="field"><label for="userInput">Usuário</label><div class="input-wrap"><svg><use href="#i-user"></use></svg><input id="userInput" value="demo" autocomplete="username" aria-label="Usuário"></div></div>
+                <div class="field"><label for="userInput">Usuário</label><div class="input-wrap"><svg><use href="#i-user"></use></svg><input id="userInput" value="teste" autocomplete="username" aria-label="Usuário"></div></div>
                 <div class="field"><label for="passInput">Senha</label><div class="input-wrap"><svg><use href="#i-lock"></use></svg><input id="passInput" type="password" value="demo1234" autocomplete="current-password" aria-label="Senha"><button class="trail" type="button" id="togglePass" aria-label="Mostrar senha"><svg><use href="#i-eye"></use></svg></button></div>
                   <div class="login-options"><button type="button" class="check is-on" id="rememberBtn"><i><svg><use href="#i-check"></use></svg></i>Lembrar acesso</button></div>
                 </div>
@@ -1091,7 +1091,7 @@ body.focus-mode .focus-exit{display:flex}
           </section>
 
           <section class="screen home" data-screen="home">
-            <div class="home-head"><div><div class="mono" id="homeDate">Quarta, 27 nov</div><h1 id="homeGreeting">Olá, Demo</h1></div><div class="head-actions"><button class="icon-btn bell" id="bellBtn" aria-label="Notificações"><svg><use href="#i-bell"></use></svg><span class="badge" aria-hidden="true">2</span></button><button class="avatar ember" id="homeAvatar" aria-label="Abrir perfil">T</button></div></div>
+            <div class="home-head"><div><div class="mono" id="homeDate">Quarta, 27 nov</div><h1 id="homeGreeting">Olá, Teste</h1></div><div class="head-actions"><button class="icon-btn bell" id="bellBtn" aria-label="Notificações"><svg><use href="#i-bell"></use></svg><span class="badge" aria-hidden="true">2</span></button><button class="avatar ember" id="homeAvatar" aria-label="Abrir perfil">T</button></div></div>
             <button class="home-search" id="homeSearch" aria-label="Buscar função no aplicativo"><svg><use href="#i-search"></use></svg><span>Buscar</span><em>ordens · mapa · estoque</em></button>
 <div class="op-card"><span class="lbl">OS do dia</span><div class="op-main"><div class="op-total"><strong id="homeOSCount">12</strong><span class="of">ordens</span></div><div class="op-split"><div class="op-metric"><b id="homeOpenCount">07</b><span>abertas</span></div><div class="op-metric"><b id="homeExecCount">03</b><span>em execução</span></div></div></div><button class="op-route" id="homeRouteBtn">Ver rota<svg><use href="#i-arrow-up-right"></use></svg></button></div>
             <div class="quick-grid"><button class="quick" data-goto="orders"><svg><use href="#i-list"></use></svg><span>Ordens</span></button><button class="quick" data-goto="map"><svg><use href="#i-map"></use></svg><span>Mapa</span></button><button class="quick" id="stockBtn"><svg><use href="#i-box"></use></svg><span>Estoque</span><i class="q-dot"></i></button><button class="quick" data-goto="speed"><svg><use href="#i-gauge"></use></svg><span>Teste</span></button></div>
@@ -1185,7 +1185,7 @@ body.focus-mode .focus-exit{display:flex}
             <div class="speed-head"><div class="eyebrow">Diagnóstico de rede</div><h1>Speed Test</h1></div>
             <div class="speed-tabs"><button class="speed-tab is-active" data-speed-tab="test"><svg><use href="#i-gauge"></use></svg>Teste</button><button class="speed-tab" data-speed-tab="results"><svg><use href="#i-clock"></use></svg>Resultados <b id="speedHistoryCount">2</b></button></div>
             <div class="speed-pane speed-test-pane is-active" data-speed-pane="test">
-              <div class="server-row"><div class="server-ico"><svg><use href="#i-wifi"></use></svg></div><div class="grow"><small>SERVIDOR DE TESTE</small><b>Fast Connect · Ipatinga/MG</b></div><button class="change" id="changeServer">ALTERAR</button></div>
+              <div class="server-row"><div class="server-ico"><svg><use href="#i-wifi"></use></svg></div><div class="grow"><small>SERVIDOR DE TESTE</small><b>Teste Provedor · Ipatinga/MG</b></div><button class="change" id="changeServer">ALTERAR</button></div>
               <div class="speed-gauge-wrap" id="speedGaugeWrap"><svg viewBox="0 0 248 224"><defs><linearGradient id="gaugeGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#FF5B35"/><stop offset="58%" stop-color="#FF8A61"/><stop offset="100%" stop-color="#F3B84A"/></linearGradient></defs><circle class="gauge-ticks" cx="124" cy="120" r="109" stroke-dasharray="2 12.3"/><circle class="gauge-track" cx="124" cy="120" r="94" transform="rotate(135 124 120)" stroke-dasharray="443 591"/><circle class="gauge-progress" id="speedArc" cx="124" cy="120" r="94" transform="rotate(135 124 120)" stroke-dasharray="443 591" stroke-dashoffset="443"/></svg><div class="speed-center"><svg class="down-ico"><use href="#i-download"></use></svg><span class="phase" id="speedPhase">Pronto</span><strong id="speedValue">0.0</strong><small>Mbps</small></div></div>
               <div class="speed-actions"><button class="btn btn-ember" id="speedStart"><svg><use href="#i-play"></use></svg><span>Iniciar teste</span></button></div>
             </div>
@@ -1194,7 +1194,7 @@ body.focus-mode .focus-exit{display:flex}
                 <button class="link-btn" id="backToSpeed" style="display:inline-flex;align-items:center;gap:4px;font-size:6.5px;color:var(--muted);margin-bottom:5px"><svg style="width:11px;height:11px"><use href="#i-arrow-left"></use></svg>Voltar ao teste</button>
                 <div class="speed-result-hero"><small>Download</small><strong id="speedResultValue">952.0<span>Mbps</span></strong><span class="ok"><svg><use href="#i-check"></use></svg>Concluído</span></div>
                 <div class="speed-stats"><div class="speed-stat"><small>DOWNLOAD</small><b id="statDown">952.0</b><span>Mbps</span></div><div class="speed-stat"><small>UPLOAD</small><b id="statUp">835.3</b><span>Mbps</span></div><div class="speed-stat"><small>PING</small><b id="statPing">5</b><span>ms</span></div></div>
-                <div class="tiny" id="resultServer" style="text-align:center;margin-bottom:8px">Fast Connect · Ipatinga/MG</div>
+                <div class="tiny" id="resultServer" style="text-align:center;margin-bottom:8px">Teste Provedor · Ipatinga/MG</div>
                 <div class="quality" id="speedQuality"><span class="qdot"></span><div><b>Conexão excelente</b><span>Ideal para instalação e testes</span></div><span class="score">98</span></div>
                 <div class="speed-result-actions" id="speedResultActions"><button class="btn btn-blue" id="saveSpeed"><svg><use href="#i-save"></use></svg>Salvar imagem</button><button class="btn btn-ghost" id="newSpeed"><svg><use href="#i-refresh"></use></svg>Novo teste</button></div>
               </div>
@@ -1206,7 +1206,7 @@ body.focus-mode .focus-exit{display:flex}
 
           <section class="screen profile" data-screen="profile">
             <div class="profile-head"><div><div class="eyebrow">Conta e preferências</div><h1>Perfil</h1><div class="sub">Ajuste o app para o seu jeito de trabalhar.</div></div><div class="avatar ember">RS</div></div>
-            <div class="account-card"><div class="avatar">TD</div><div class="grow"><b>Técnico Demo</b><span>Supervisor de Redes · Fast Connect</span></div></div>
+            <div class="account-card"><div class="avatar">T</div><div class="grow"><b>Teste</b><span>Supervisor de Redes · Teste Provedor</span></div></div>
             <div class="settings-card"><div class="settings-title"><svg><use href="#i-sun"></use></svg>Aparência</div><div class="theme-seg" id="themeSeg"><button class="theme-opt" data-theme-opt="auto"><svg><use href="#i-monitor"></use></svg>Automático</button><button class="theme-opt" data-theme-opt="claro"><svg><use href="#i-sun"></use></svg>Claro</button><button class="theme-opt is-active" data-theme-opt="escuro"><svg><use href="#i-moon"></use></svg>Escuro</button></div><div class="text-panel"><div class="tp-head"><b>Tamanho do texto</b><span class="percent" id="textPercent">100%</span></div><div class="size-control"><button class="size-btn" id="textMinus" aria-label="Diminuir texto">A−</button><input class="range" id="textRange" type="range" min="85" max="135" step="5" value="100" aria-label="Tamanho do texto"><button class="size-btn" id="textPlus" aria-label="Aumentar texto">A+</button></div><div class="preview" id="textPreview"><small>PRÉVIA</small><b>Ordem #4821 · Maria Souza</b><span>Rua das Acácias, 142 · Centro</span></div><div class="row" style="margin-top:7px"><span class="tiny">O sistema respeita o tamanho de fonte do aparelho.</span><button class="link-btn" id="textReset" style="margin-left:auto;font-size:6.5px;color:var(--ember2)">Restaurar</button></div></div></div>
             <div class="settings-card"><div class="settings-title"><svg><use href="#i-sliders"></use></svg>Preferências</div><button class="pref-row is-on" data-pref><span class="pref-ico"><svg><use href="#i-bell"></use></svg></span><div class="grow"><b>Notificações</b><span>Novas ordens e mensagens da central</span></div><span class="switch"></span></button><button class="pref-row is-on" data-pref><span class="pref-ico"><svg><use href="#i-pin"></use></svg></span><div class="grow"><b>Localização</b><span>Usada apenas durante a operação</span></div><span class="switch"></span></button><button class="pref-row" data-pref><span class="pref-ico"><svg><use href="#i-download"></use></svg></span><div class="grow"><b>Dados móveis</b><span>Permitir anexos fora do Wi-Fi</span></div><span class="switch"></span></button></div>
             <button class="settings-card" id="aboutBtn" style="display:flex;align-items:center;width:100%;text-align:left"><span class="pref-ico" style="margin-right:8px"><svg style="width:12px;height:12px;color:var(--muted)"><use href="#i-shield"></use></svg></span><div class="grow"><b style="font-size:7.5px;font-weight:650">Sobre o aplicativo</b><span style="display:block;font-size:5.8px;color:var(--dim);margin-top:2px">Versão, termos e suporte</span></div><svg style="width:13px;height:13px;color:var(--dim)"><use href="#i-chevron"></use></svg></button>
@@ -1237,7 +1237,7 @@ body.focus-mode .focus-exit{display:flex}
 </div>
 <button class="focus-exit" id="focusExit"><svg><use href="#i-arrow-left"></use></svg>Sair da tela cheia</button>
 <script src="vendor/leaflet.js"></script>
-<script src="data/bench-db-public.js"></script>
+<script src="data/bench-db-demo.js"></script>
 <script>
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -2019,8 +2019,8 @@ function setGauge(fraction) {
   arc.style.strokeDashoffset = String(SPEED_ARC * (1 - Math.max(0, Math.min(1, fraction))));
 }
 let speedHistory = [
-  { when: "12 nov · 16:42", server: "Fast Connect · Ipatinga/MG", down: "918.4", up: "801.2", ping: "6" },
-  { when: "11 nov · 09:18", server: "Fast Connect · Ipatinga/MG", down: "934.7", up: "822.9", ping: "5" }
+  { when: "12 nov · 16:42", server: "Teste Provedor · Ipatinga/MG", down: "918.4", up: "801.2", ping: "6" },
+  { when: "11 nov · 09:18", server: "Teste Provedor · Ipatinga/MG", down: "934.7", up: "822.9", ping: "5" }
 ];
 function showSpeedPane(name) {
   if (name === "test" && state.speed.done) resetSpeed();
@@ -2095,7 +2095,7 @@ function runSpeed() {
       $("#statDown").textContent = "952.0";
       $("#statUp").textContent = "835.3";
       $("#statPing").textContent = "5";
-      $("#resultServer").textContent = $(".server-row b")?.textContent || "Fast Connect · Ipatinga/MG";
+      $("#resultServer").textContent = $(".server-row b")?.textContent || "Teste Provedor · Ipatinga/MG";
       speedHistory.unshift({ when: "Agora", server: $("#resultServer").textContent, down: "952.0", up: "835.3", ping: "5" });
       renderSpeedHistory();
       showSpeedPane("result");
@@ -2191,7 +2191,7 @@ function providerSheet() {
   const name = currentProviderName();
   if (!name || name === "Nenhum provedor") { addProviderSheet(); return; }
   openSheet(`<div class="sheet-prov-head"><h2>Provedor de acesso</h2><button class="sheet-add" data-add-provider aria-label="Adicionar outro provedor">${svgUse("i-plus")}</button></div><p class="sheet-sub">Selecione o provedor vinculado ao seu acesso de técnico.</p>
-    <button class="provider-option" data-provider="Fast Connect" data-provider-detail="Ipatinga/MG · Matriz"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Fast Connect</b><span>Ipatinga/MG · Matriz</span></div><span class="p-check">${svgUse("i-check")}</span></button>
+    <button class="provider-option" data-provider="Teste Provedor" data-provider-detail="Ipatinga/MG · Matriz"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Teste Provedor</b><span>Ipatinga/MG · Matriz</span></div><span class="p-check">${svgUse("i-check")}</span></button>
     <button class="provider-option" data-provider="Fibra Mais" data-provider-detail="Vale do Aço · Filial"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Fibra Mais</b><span>Vale do Aço · Filial</span></div></button>
     <div style="height:8px"></div><button class="btn btn-soft" data-close-sheet>Fechar</button>`);
 }
@@ -2267,7 +2267,7 @@ function detailMenuSheet() {
 }
 function serverSheet() {
   openSheet(`<h2>Servidor de teste</h2><p class="sheet-sub">Escolha o ponto de medição mais próximo.</p>
-    <button class="provider-option" data-server="Fast Connect · Ipatinga/MG"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Fast Connect · Ipatinga/MG</b><span>Latência estimada: 5 ms</span></div><span class="p-check">${svgUse("i-check")}</span></button>
+    <button class="provider-option" data-server="Teste Provedor · Ipatinga/MG"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Teste Provedor · Ipatinga/MG</b><span>Latência estimada: 5 ms</span></div><span class="p-check">${svgUse("i-check")}</span></button>
     <button class="provider-option" data-server="Fibra Mais · Vale do Aço"><span class="p-ico">${svgUse("i-wifi")}</span><div><b>Fibra Mais · Vale do Aço</b><span>Latência estimada: 12 ms</span></div></button>`);
 }
 function aboutSheet() {
@@ -2823,7 +2823,7 @@ function serviceTemplate(kind, os) {
   const drop = 18 + (num % 6) * 4;
   const cto = "CTO-" + (10 + (num % 90));
   const porta = 1 + (num % 8);
-  const wifi = "FastConnect-" + slug;
+  const wifi = "TesteProvedor-" + slug;
   if (kind === "instalacao") {
     return [
       "Equipamento utilizado",
@@ -2844,7 +2844,7 @@ function serviceTemplate(kind, os) {
       "- Porta da CTO: " + porta,
       "- Situação do serviço: ativado",
       "",
-      "Nome do responsável: Técnico Demo",
+      "Nome do responsável: Teste",
       "",
       "Descrição do Serviço Prestado: " + os.service + " em " + os.shortAddress + ". " + os.content,
       "",
